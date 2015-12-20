@@ -131,11 +131,16 @@ url: http://123.56.227.132:8080/admin/project/detail
   "data":""
 }
 ```json
+
+
+
 ************用户端使用的接口*****************：
 6、获取用户将要参加的project列表接口
 url: http://123.56.227.132:8080/admin/project/create
+
 参数：
 userAccount
+
 返回：
 ```json
 {
@@ -158,8 +163,10 @@ userAccount
 }
 ```
 7、根据用户账号查询属于哪个project
+
 参数：
 userAccount
+
 返回：
 ```json
 {
