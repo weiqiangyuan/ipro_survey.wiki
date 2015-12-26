@@ -30,7 +30,7 @@ url: http://123.56.227.132:8080/admin/project/create
   "projectName": "标题",
   "projectDesc": "描述",
   "scheduleTimeLevel" : 1，// [1-6]
-  "ActionList": [
+  "actionList": [
     {
       "timePoint" : 1, //int
       "actionNo": "ation_no", //对应该页面中接口1中的actionNo
