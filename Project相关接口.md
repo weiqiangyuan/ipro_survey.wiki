@@ -10,14 +10,12 @@ url: http://123.56.227.132:8080/admin/action/list
     {
       "actionNo": "123",
       "type": 1,
-      "name": "hehe",
-      "showStyle": 2
+      "name": "hehe"
     },
     {
       "actionNo": "123",
       "type": 1,
-      "name": "hehe",
-      "showStyle": 2
+      "name": "hehe"
     }
   ]
 ``` 
