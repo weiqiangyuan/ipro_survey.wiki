@@ -77,7 +77,7 @@ projectNo（预留）
 }
 ```
 4、获取project详情
-url: http://123.56.227.132:8080/admin/project/detail
+url: http://123.56.227.132:8080/admin/project/projectDetail
 参数：projectNo：
 返回：
 ```json
