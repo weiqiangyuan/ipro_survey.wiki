@@ -127,7 +127,7 @@ url: http://123.56.227.132:8080/admin/project/projectDetail
     }
   ]
 }
-```
+```json
 返回：
 ```json
 {
