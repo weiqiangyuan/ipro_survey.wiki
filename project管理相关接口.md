@@ -1,6 +1,6 @@
 1、创建project界面，读取事件列表页的接口
 
-url: http://123.56.227.132:8080//user/showUserDetail
+url: http://123.56.227.132:8080/admin/action/list
 
 参数（至少要有account参数，其余参数为创建用户使用）:
 
